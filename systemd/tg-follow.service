@@ -1,0 +1,17 @@
+[Unit]
+Description=TG follow: Analog_Bridge txTg = last received DMR talkgroup
+After=network.target mmdvm_bridge.service analog_bridge.service
+Wants=analog_bridge.service
+
+[Service]
+Type=simple
+Environment=TG_FOLLOW_DEFAULT=25518
+Environment=TG_FOLLOW_REVERT=900
+Environment=TG_FOLLOW_HOST=127.0.0.1
+ExecStart=/usr/bin/python3 /usr/local/bin/tg_follow.py
+Restart=always
+RestartSec=2
+User=root
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Secrets
+secrets.env
+*.local
+gw-configs.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs
+*.log
+/var/log/
+
+# Runtime
+/tmp/ABInfo_*.json

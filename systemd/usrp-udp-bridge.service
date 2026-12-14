@@ -1,0 +1,24 @@
+[Unit]
+Description=USRP <-> SvxLink UDP audio bridge (Analog_Bridge <-> SvxLink)
+After=network.target
+
+[Service]
+Type=simple
+Environment=USRP_LISTEN_HOST=127.0.0.1
+Environment=USRP_LISTEN_PORT=34001
+Environment=USRP_TARGET_HOST=127.0.0.1
+Environment=USRP_TARGET_PORT=32001
+Environment=SVX_RX_HOST=127.0.0.1
+Environment=SVX_RX_PORT=34010
+Environment=SVX_TX_HOST=127.0.0.1
+Environment=SVX_TX_PORT=34011
+Environment=SVX_RATE=16000
+Environment=VOX_THRESH=40
+Environment=HANG_FRAMES=50
+ExecStart=/usr/bin/python3 /usr/local/bin/usrp_udp_bridge.py
+Restart=always
+RestartSec=2
+User=root
+
+[Install]
+WantedBy=multi-user.target

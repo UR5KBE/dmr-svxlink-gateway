@@ -1,0 +1,16 @@
+{
+  "nodeLocation": "DMR-SvxLink Gateway",
+  "hidden": false,
+  "qth": [
+    {
+      "name": "UR5KBE Gateway",
+      "pos": { "lat": 0.0, "long": 0.0, "alt": 0 },
+      "rx": { "freq": 435000000, "sqlType": "VOCODER", "ant": "None" },
+      "tx": { "freq": 435000000, "pwr": 0, "ant": "None" }
+    }
+  ],
+  "callsign": "UR5KBE-L",
+  "hosts": [
+    { "callsign": "UR5KBE", "priority": 1, "ip": "" }
+  ]
+}
